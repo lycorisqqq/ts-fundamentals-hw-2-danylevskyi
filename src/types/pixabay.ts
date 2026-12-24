@@ -1,3 +1,12 @@
-export type PixabayImage = {};
+// Лише ті поля відповіді Pixabay, які використовує застосунок
+export interface PixabayImage {
+  webformatURL: string;
+  largeImageURL: string;
+  tags: string;
+}
 
-export type PixabayResponse = {};
+export interface PixabayResponse {
+  total: number;
+  totalHits: number;
+  hits: PixabayImage[];
+}
